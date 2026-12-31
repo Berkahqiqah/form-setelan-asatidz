@@ -1,6 +1,6 @@
 /** KONFIGURASI PANITIA. Umur, size, dan batas waktu harus sama dengan server.gs. */
 const CONFIG = {
-  adminWhatsApp: "628963304451",
+  adminWhatsApp: "6289633044451",
   appsScriptUrl: "https://script.google.com/macros/s/AKfycbwKs2VTmQGedYDe_5lb7jBnVQ-8snmVZ_iW32-RNlXm9CqIO5i9nfgvHh0Uz3IM_xzZ/exec",
   // 31 Desember 2026 pukul 24.00 WIB.
   closingDateIso: "2027-01-01T00:00:00+07:00",
